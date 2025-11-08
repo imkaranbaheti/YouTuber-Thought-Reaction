@@ -1,0 +1,6 @@
+# Ignore OS and editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+node_modules/

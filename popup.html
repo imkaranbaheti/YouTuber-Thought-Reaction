@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Thought Reaction</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>YouTube Thought Reaction</h1>
+        <p class="subtitle">
+            <span class="icon">💭</span> Ready to capture your thoughts
+        </p>
+    </header>
+    
+    <hr class="section-divider">
+    
+    <!-- Main Input Section -->
+    <section class="input-section">
+        <textarea 
+            id="thought-input" 
+            placeholder="What's on your mind about this video? Share your thoughts, reactions, or insights..."
+            rows="4"
+        ></textarea>
+        
+        <div class="button-container">
+            <button id="log-thought-btn" class="primary-btn">
+                Log Your Thoughts 💡
+            </button>
+            <button id="timeline-btn" class="secondary-btn">
+                Timeline 📊
+            </button>
+        </div>
+    </section>
+    
+    <hr class="section-divider">
+    
+    <!-- Recent Thoughts Section -->
+    <section class="recent-thoughts-section">
+        <h3>Recent Thoughts</h3>
+        <div id="thoughts-container">
+            <p class="no-thoughts">No thoughts logged yet. Start sharing your reactions!</p>
+        </div>
+    </section>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

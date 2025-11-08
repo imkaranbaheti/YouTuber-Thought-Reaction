@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>YouTuber Thought Reaction — Timeline</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="timeline.css" />
+</head>
+<body>
+  <header class="tl-header">
+    <div class="brand">
+      <span class="logo">💭</span>
+      <h1>YouTuber Thought Reaction</h1>
+    </div>
+
+    <div class="filters">
+      <input id="q" class="search" type="search" placeholder="Search title, thought, or tag…" />
+    </div>
+
+    <nav class="actions">
+      <button id="export-txt" class="btn ghost">Export .txt</button>
+      <button id="export-json" class="btn ghost">Export .json</button>
+      <button id="export-csv" class="btn ghost">Export .csv</button>
+      <button id="clear-all" class="btn danger">Delete / Clear All</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="empty-state" class="empty hidden">
+      <div class="empty-card">
+        <div class="emoji">🌀</div>
+        <h2>No thoughts yet</h2>
+        <p>Log a thought from the popup on any YouTube video, then return here.</p>
+      </div>
+    </section>
+
+    <section id="cards" class="cards"></section>
+  </main>
+
+  <footer class="tl-footer">
+    <span id="count-videos">0 videos</span>
+    <span>•</span>
+    <span id="count-thoughts">0 thoughts</span>
+  </footer>
+
+  <script src="timeline.js"></script>
+</body>
+</html>
